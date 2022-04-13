@@ -1,22 +1,15 @@
 <HTml>
-    <head>
-        <style>
-        <body> 
-            {
-  background-color: rgb(179, 179, 179);
-}
+<head>
 
-h1 {
-  color:rgb(9, 0, 2);
-  text-align: center;
-}
-
-p {
-  font-family: verdana;
-  font-size: 20px;
-}
+<style>
 </style>
+<!--External Stylesheet-->
+        <body style="background:gray;">
+</body> 
+
+
 </head>
+<
 <body>
 <title>Dublin Health University</title>
 <meta charset="utf-8">
@@ -59,7 +52,7 @@ p {
         </ol>
         </main>
         <h3>Open from <time>9:00am</time> to <time>6:00pm</time> Mon-Fri.</h3>
-<i><b> Phone 1-800-555-5555 for appoitments or any question</b></i><br>
+<i><b> Phone 1-800-555-5555 for appointments or any question</b></i><br>
 76 Thomas Street<br>
 Dublin 8<br>
 </div>
@@ -69,5 +62,5 @@ Dublin 8<br>
 <a hfer="mailto:info@dhu.ie">contact: info@dhu.ie</a>
 </i></small>
 </footer>
-</body>
+
     </HTml>
