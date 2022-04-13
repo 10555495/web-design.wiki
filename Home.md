@@ -24,8 +24,9 @@ p {
 </body>   
 <body>    
     <div>
-        <img src="transparente.png"width="300"height="300"align="left"/>
-            <img src="transparente.png"width="300"height="300"align="right"/>
+
+        <img src="logo.jpg"width="300"height="300"align="left"/>
+            <img src="logo.jpg"width="300"height="300"align="right"/>
     </div>
     <br>
     <header><i><h1 align="center">Dublin Health University</i></h1></header><br>
