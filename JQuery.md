@@ -21,7 +21,7 @@
         <div class="content">
           <div class="row">
             <div class="details">
-              <span>Psychology</span>
+              <span>Reserve Course</span>
               <p>Psychology</p>
             </div>
             <div class="reserve">Reserve</div>
