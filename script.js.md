@@ -1,8 +1,11 @@
 let count = 0;
+//if add to cart btn clicked
 $('.cart-btn').on('click', function (){
   let cart = $('.cart-nav');
+  // find the img of that card which button is clicked by user
   let imgtodrag = $(this).parent('.buttons').parent('.content').parent('.card').find("img").eq(0);
   if (imgtodrag) {
+    // duplicate the img
     var imgclone = imgtodrag.clone().offset({
       top: imgtodrag.offset().top,
       left: imgtodrag.offset().left
